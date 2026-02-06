@@ -1,0 +1,5 @@
+
+MIN_FREQ_HZ = 0.6
+MAX_FREQ_HZ = 3.5
+EPS = 1e-12
+ENABLE_KALMAN = False
